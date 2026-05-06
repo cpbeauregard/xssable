@@ -5,14 +5,34 @@
 #    pip-compile --output-file requirements.txt requirements.in
 #
 bcrypt==3.1.6
-cffi==1.12.1              # via bcrypt
-click==7.0                # via flask
+    # via -r requirements.in
+blinker==1.9.0
+    # via flask
+cffi==1.12.1
+    # via bcrypt
+click==8.3.3
+    # via flask
+flask==3.1.3
+    # via
+    #   -r requirements.in
+    #   flask-seasurf
+    #   flask-session
 flask-seasurf==0.2.2
+    # via -r requirements.in
 flask-session==0.3.1
-flask==1.0.2
-itsdangerous==1.1.0       # via flask
-jinja2==2.10              # via flask
-markupsafe==1.1.0         # via jinja2
-pycparser==2.19           # via cffi
-six==1.12.0               # via bcrypt
-werkzeug==0.14.1          # via flask
+    # via -r requirements.in
+itsdangerous==2.2.0
+    # via flask
+jinja2==3.1.6
+    # via flask
+markupsafe==3.0.3
+    # via
+    #   flask
+    #   jinja2
+    #   werkzeug
+pycparser==2.19
+    # via cffi
+six==1.12.0
+    # via bcrypt
+werkzeug==3.1.8
+    # via flask
